@@ -80,6 +80,16 @@
         "FF": 1,
         "FS": 1
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 0.7,
+      "scouts": {
+        "FC": 1,
+        "PS": 1
+      }
     }
   ]
 }

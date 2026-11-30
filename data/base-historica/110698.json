@@ -128,6 +128,16 @@
         "DE": 6,
         "GS": 2
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 0.9,
+      "scouts": {
+        "DE": 3,
+        "GS": 3
+      }
     }
   ]
 }

@@ -44,6 +44,18 @@
       "scouts": {
         "FC": 1
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 1.4,
+      "scouts": {
+        "FC": 1,
+        "FF": 1,
+        "FS": 2,
+        "I": 1
+      }
     }
   ]
 }

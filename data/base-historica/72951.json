@@ -249,6 +249,17 @@
       "media": null,
       "pontos": 0,
       "scouts": {}
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 3.7,
+      "scouts": {
+        "CA": 1,
+        "FC": 1,
+        "SG": 1
+      }
     }
   ]
 }

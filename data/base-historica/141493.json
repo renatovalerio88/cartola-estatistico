@@ -1,0 +1,19 @@
+{
+  "id": 141493,
+  "nome": null,
+  "posicao": "ATA",
+  "clube": "",
+  "historico": [
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 6.2,
+      "scouts": {
+        "A": 1,
+        "DS": 1,
+        "FC": 1
+      }
+    }
+  ]
+}

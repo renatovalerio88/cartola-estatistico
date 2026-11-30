@@ -180,6 +180,18 @@
       "scouts": {
         "FD": 1
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 3.3,
+      "scouts": {
+        "CA": 1,
+        "DS": 3,
+        "FC": 4,
+        "FS": 2
+      }
     }
   ]
 }

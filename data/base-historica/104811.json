@@ -320,6 +320,19 @@
         "DS": 3,
         "FC": 5
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 1.2,
+      "scouts": {
+        "CA": 1,
+        "DS": 2,
+        "FC": 1,
+        "FS": 1,
+        "PC": 1
+      }
     }
   ]
 }

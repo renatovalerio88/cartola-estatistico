@@ -168,6 +168,17 @@
         "DE": 5,
         "SG": 1
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 6.3,
+      "scouts": {
+        "DE": 6,
+        "FS": 1,
+        "GS": 2
+      }
     }
   ]
 }

@@ -271,6 +271,18 @@
         "FS": 3,
         "SG": 1
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 6.4,
+      "scouts": {
+        "CA": 1,
+        "DS": 5,
+        "FC": 2,
+        "FS": 1
+      }
     }
   ]
 }

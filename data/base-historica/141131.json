@@ -93,6 +93,16 @@
         "DS": 3,
         "FC": 3
       }
+    },
+    {
+      "rodada": 37,
+      "preco": null,
+      "media": null,
+      "pontos": 2.4,
+      "scouts": {
+        "DS": 2,
+        "FC": 2
+      }
     }
   ]
 }
