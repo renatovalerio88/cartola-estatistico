@@ -361,6 +361,18 @@
         "FS": 2,
         "G": 1
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 12.2,
+      "scouts": {
+        "A": 1,
+        "DS": 1,
+        "FF": 4,
+        "FS": 5
+      }
     }
   ]
 }

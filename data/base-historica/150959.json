@@ -35,6 +35,17 @@
       "scouts": {
         "SG": 1
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 8.5,
+      "scouts": {
+        "DS": 2,
+        "FS": 1,
+        "SG": 1
+      }
     }
   ]
 }

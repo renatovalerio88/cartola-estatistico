@@ -270,6 +270,16 @@
         "FS": 1,
         "GS": 1
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 6.8,
+      "scouts": {
+        "DE": 6,
+        "GS": 1
+      }
     }
   ]
 }

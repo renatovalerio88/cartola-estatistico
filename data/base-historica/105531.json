@@ -350,6 +350,21 @@
         "FS": 1,
         "I": 1
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 15,
+      "scouts": {
+        "FC": 3,
+        "FD": 1,
+        "FF": 1,
+        "FS": 2,
+        "G": 1,
+        "I": 1,
+        "SG": 1
+      }
     }
   ]
 }

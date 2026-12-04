@@ -65,6 +65,15 @@
         "FD": 2,
         "FS": 2
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": -0.1,
+      "scouts": {
+        "I": 1
+      }
     }
   ]
 }

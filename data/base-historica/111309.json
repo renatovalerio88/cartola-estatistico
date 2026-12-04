@@ -256,6 +256,16 @@
       "media": null,
       "pontos": 0,
       "scouts": {}
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 13,
+      "scouts": {
+        "G": 1,
+        "SG": 1
+      }
     }
   ]
 }

@@ -288,6 +288,15 @@
       "media": null,
       "pontos": 2.15,
       "scouts": {}
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 9.09,
+      "scouts": {
+        "V": 1
+      }
     }
   ]
 }

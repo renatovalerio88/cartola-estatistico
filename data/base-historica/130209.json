@@ -321,6 +321,17 @@
         "G": 1,
         "I": 1
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 5.2,
+      "scouts": {
+        "FD": 2,
+        "FF": 1,
+        "FS": 4
+      }
     }
   ]
 }

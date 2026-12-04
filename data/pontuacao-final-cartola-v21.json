@@ -3,10 +3,10 @@
   "politicaRetrospectiva": "somente rodadas com resultado pós-rodada explícito; rodada-alvo de mercado aberto fica fora automaticamente",
   "statusColeta": {
     "rodadaAtual": 38,
-    "statusMercado": 2,
+    "statusMercado": 6,
     "bolaRolando": false
   },
-  "rodadaMaximaCandidata": 38,
+  "rodadaMaximaCandidata": 37,
   "rodadaMaximaProcessada": 25,
   "rodadaAtualIncluida": false,
   "rodadasIgnoradasPorResultadoIncompleto": [],

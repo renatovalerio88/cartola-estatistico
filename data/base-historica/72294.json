@@ -261,6 +261,15 @@
         "DE": 2,
         "GS": 2
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": -2,
+      "scouts": {
+        "GS": 2
+      }
     }
   ]
 }

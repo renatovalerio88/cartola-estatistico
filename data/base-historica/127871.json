@@ -126,6 +126,19 @@
       "scouts": {
         "FS": 4
       }
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 12.6,
+      "scouts": {
+        "FC": 1,
+        "FS": 4,
+        "FT": 1,
+        "G": 1,
+        "I": 1
+      }
     }
   ]
 }

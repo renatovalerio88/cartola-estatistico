@@ -81,6 +81,17 @@
       "media": null,
       "pontos": 0,
       "scouts": {}
+    },
+    {
+      "rodada": 38,
+      "preco": null,
+      "media": null,
+      "pontos": 6.2,
+      "scouts": {
+        "FD": 3,
+        "FF": 2,
+        "FS": 2
+      }
     }
   ]
 }
